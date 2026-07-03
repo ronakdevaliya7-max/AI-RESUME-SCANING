@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-multipart
+python-dotenv
+alembic
+pydantic[email]>=2.7.0
+nltk>=3.8.1
+scikit-learn
+pymupdf
+python-docx
+python-jose[cryptography]
+passlib
+bcrypt<4.0.0
